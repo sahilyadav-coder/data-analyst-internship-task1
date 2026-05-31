@@ -1,0 +1,28 @@
+CustomerID,Full Name,AGE,Gender,Country,Purchase_Amount,Date of Purchase,Email,Loyalty_Score
+1,Alice Johnson,29,Female,USA,250.50,2024-01-15,alice@gmail.com,8.5
+2,Bob Smith,34,male,united states,175.00,15-01-2024,bob@yahoo.com,7.2
+3,Carol White,,F,UK,320.00,2024/01/20,carol@gmail.com,9.1
+4,David Brown,45,Male,United Kingdom,90.75,20-01-2024,david@hotmail.com,6.8
+1,Alice Johnson,29,Female,USA,250.50,2024-01-15,alice@gmail.com,8.5
+5,Eva Green,28,female,canada,410.25,2024-01-22,eva@gmail.com,
+6,Frank Lee,52,M,CANADA,88.00,22/01/2024,frank@yahoo.com,5.5
+7,Grace Kim,31,Female,australia,530.00,2024-01-25,grace@gmail.com,9.8
+8,Henry Davis,N/A,male,Australia,210.00,25-01-2024,henry@hotmail.com,7.0
+9,Ivy Clark,26,Female,India,145.50,2024/01/28,ivy@gmail.com,8.2
+10,Jack Wilson,38,MALE,india,305.00,28-01-2024,jack@yahoo.com,7.9
+11,Karen Moore,,,Germany,95.00,2024-02-01,karen@gmail.com,6.1
+12,Liam Taylor,41,Male,germany,440.00,01-02-2024,liam@hotmail.com,8.7
+13,Mia Anderson,33,Female,France,185.75,2024/02/05,mia@gmail.com,7.4
+14,Noah Thomas,27,male,france,260.00,05-02-2024,noah@yahoo.com,8.0
+14,Noah Thomas,27,male,france,260.00,05-02-2024,noah@yahoo.com,8.0
+15,Olivia Martin,N/A,Female,Brazil,370.50,2024-02-10,olivia@gmail.com,
+16,Paul Jackson,55,M,brazil,120.00,10-02-2024,paul@hotmail.com,5.8
+17,Quinn Harris,30,Female,Japan,490.25,2024/02/12,quinn@gmail.com,9.3
+18,Ryan Lewis,44,Male,japan,75.00,12-02-2024,ryan@yahoo.com,4.9
+19,Sara Walker,22,female,China,215.00,2024-02-15,sara@gmail.com,7.6
+20,Tom Hall,36,MALE,china,330.00,15-02-2024,tom@hotmail.com,
+21,Uma Allen,29,Female,Mexico,155.50,2024/02/18,uma@gmail.com,8.1
+22,Victor Young,48,,mexico,280.00,18-02-2024,victor@yahoo.com,7.3
+23,Wendy King,35,Female,South Korea,425.75,2024-02-20,wendy@gmail.com,9.0
+24,Xander Scott,31,Male,south korea,190.00,20-02-2024,xander@hotmail.com,6.5
+25,Yara Green,26,female,Nigeria,340.25,2024/02/22,yara@gmail.com,8.4
